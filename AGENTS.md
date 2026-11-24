@@ -65,6 +65,7 @@ Use a method only when it resolves a live uncertainty. Stop clarifying when rema
 - If tests are explicitly out of scope, use appropriate static checks, dry runs, read-back, or focused diff review and state what they cannot establish.
 - Continue until the authorized goal is verified or a real blocker requires input. Do not rerun successful checks without new changes, failures, or unresolved doubts.
 - Parallelize work only when prerequisites are resolved and write ownership is clear. The main agent integrates the results and verifies the combined behavior.
+- Before launching GPU work, check which GPUs are free with `nvidia-smi`, and leave GPUs that other users' processes occupy alone. Size the allocation to the work and use every free GPU it can use: spread one job that scales across them, or run independent jobs, such as sweep cells, seeds, datasets, or evaluation shards, side by side and start queued ones as GPUs free up. Leave a free GPU idle only when the remaining work cannot use it, such as a job too small to gain from more devices, and say why. When the GPU count changes within a comparison, keep the effective batch size and other conditions the same. After launch, check that the GPUs are actually busy; low utilization points to a bottleneck such as data loading.
 - Request independent review when it can resolve a material uncertainty or the user asks; `review` owns the protocol, including cross-model requests. Integrate supported findings and record their disposition. Review agreement is not experimental proof.
 
 ## Debugging and Dependencies
