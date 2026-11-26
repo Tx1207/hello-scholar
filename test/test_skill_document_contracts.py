@@ -190,6 +190,23 @@ class SkillDocumentContractTests(unittest.TestCase):
         search = (ROOT / "skills/literature-search/SKILL.md").read_text(encoding="utf-8")
         self.assertIn("a stable link that was actually opened", search)
         self.assertIn("Never put draft sentences, unpublished results", search)
+        self.assertIn("Only level 3 counts as a core claim already covered", search)
+        self.assertIn("Cite the source of every level", search)
+        self.assertIn("Levels 2 and 3 require having read the paper's experiments", search)
+        for name in ("related-work-template.md", "related-work-template.zh_CN.md"):
+            template = (ROOT / "skills/literature-search/assets" / name).read_text(encoding="utf-8")
+            self.assertIn("0–3", template)
+        self.assertIn("coverage levels of `literature-search`", review)
+        self.assertIn("if they do not, the conditions are effectively comparable, so rate it level 3", search)
+        self.assertIn("marked concurrent rather than covered", search)
+        self.assertIn("work the paper must name", search)
+        self.assertIn("judged again under significance", review)
+        self.assertIn("official review form for that year", review)
+        self.assertIn("beyond measuring the phenomenon", storyline)
+        self.assertIn("level 3 of the coverage levels in `literature-search`", storyline)
+        for name in ("paper-rules.md", "paper-rules.zh_CN.md"):
+            rules = (ROOT / "skills/paper-storyline/assets" / name).read_text(encoding="utf-8")
+            self.assertIn("literature-search", rules)
         for name in ("AGENTS.md", "AGENTS-zh.md"):
             self.assertNotIn("paper-storyline", (ROOT / name).read_text(encoding="utf-8"))
         for path in (ROOT / "skills").glob("paper-*/**/*.md"):

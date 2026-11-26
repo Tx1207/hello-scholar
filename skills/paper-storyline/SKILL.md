@@ -22,13 +22,13 @@ When the direction is open, give two or three substantively different storyline 
 - the evidence it needs, and which existing Runs and artifacts already support it;
 - its largest risk, and the earliest observation that could refute it.
 
-The user chooses or combines them. When a comparison needs help, score each candidate with the idea review of `paper-review`; before the storyline Spec exists, these scores and the search results stay in the reply or where the user says, and move beside the Spec once it is created. Keep the user's research objective and hard constraints; when a candidate's core claim is already covered by existing work, state what covers it and drop the candidate instead of inventing a module to rescue it.
+The user chooses or combines them. When a comparison needs help, score each candidate with the idea review of `paper-review`; before the storyline Spec exists, these scores and the search results stay in the reply or where the user says, and move beside the Spec once it is created. Keep the user's research objective and hard constraints; when a candidate's core claim is already covered by existing work, meaning level 3 of the coverage levels in `literature-search` (systematic evidence under comparable conditions), state what covers it and drop the candidate instead of inventing a module to rescue it. A mention or a qualitative example in prior work leaves room for the claim.
 
 ## Write the storyline Spec
 
 Save it through `manage-specs` as a Spec of type `paper`. Use [assets/paper-spec-template.md](assets/paper-spec-template.md) for English or [assets/paper-spec-template.zh_CN.md](assets/paper-spec-template.zh_CN.md) for Chinese.
 
-Keep two to four core claims, each an `AC-NN` that states the claim, the evidence that could support it (a comparison, analysis, or proof) with its judgment criterion, the corresponding Runs, and the current strength of the evidence (strong, adequate, weak, or none). State each claim so that evidence could refute it; a claim without results stays pending rather than written as established.
+Keep two to four core claims, each an `AC-NN` that states the claim, the evidence that could support it (a comparison, analysis, or proof) with its judgment criterion, the corresponding Runs, and the current strength of the evidence (strong, adequate, weak, or none). State each claim so that evidence could refute it; a claim without results stays pending rather than written as established. A claim that rests on room left by prior work at coverage level 0 or 1 states what it adds beyond measuring the phenomenon: a cause, a method, or a benchmark.
 
 List the work that does not count as a contribution, such as engineering, tuning, speedups, and tools. It may be done when it serves a core claim, such as by making its experiments possible, but it is not presented as a contribution.
 
