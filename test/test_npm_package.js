@@ -9,8 +9,8 @@ const { discoverSkills } = require("../src/skill-discovery");
 const ROOT = path.resolve(__dirname, "..");
 const MARKER = ".hello-scholar-install.json";
 const CURRENT_SKILLS = [
-  "docs-maintenance", "grilling", "handoff", "manage-specs",
-  "ponytail", "record-experiment", "release-code", "remote-run", "review", "synthesize",
+  "docs-maintenance", "grilling", "handoff", "literature-search", "manage-specs", "paper-review",
+  "paper-storyline", "ponytail", "record-experiment", "release-code", "remote-run", "review", "synthesize",
 ];
 
 // Keep paths and bytes, including empty directories, independent of the source lifetime.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Review"
+  short_description: "Score ideas and manuscripts with a fixed rubric and check for drift"
+  default_prompt: "Use $paper-review to review this paper's idea or manuscript with the fixed rubric, or to check whether recent work still serves its core claims."

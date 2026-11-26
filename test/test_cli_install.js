@@ -28,7 +28,10 @@ const CURRENT_SKILLS = [
   "docs-maintenance",
   "grilling",
   "handoff",
+  "literature-search",
   "manage-specs",
+  "paper-review",
+  "paper-storyline",
   "ponytail",
   "record-experiment",
   "release-code",
@@ -594,7 +597,7 @@ test("CLI upgrade retires all four replaced names and retains grilling, Spec and
           repoRoot, projectRoot, stdin: io.stdin, stdout: io.stdout,
         });
         assert.doesNotMatch(io.getOutput(), /Type "yes"/);
-        assert.match(io.getOutput(), /installed 5, updated 5, removed 4, skipped 0/);
+        assert.match(io.getOutput(), /installed 8, updated 5, removed 4, skipped 0/);
         assert.deepEqual(fs.readdirSync(skillRoot).sort(), CURRENT_SKILLS);
         for (const name of CURRENT_SKILLS) {
           const target = path.join(skillRoot, name);

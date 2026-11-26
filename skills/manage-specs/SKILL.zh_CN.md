@@ -39,7 +39,7 @@ description: 决定、接口、不变量、科研比较或验收标准需要稳�
 
 替代时，在 draft 中描述拟替代的前任，但暂不使其失效。只有继任者已实现、被接受使用并验证后，才写互相指向的 `supersedes` 与 `superseded_by`，并把前任标为 `superseded`。
 
-英文使用 [assets/spec-template.md](assets/spec-template.md)，中文使用 [assets/spec-template.zh_CN.md](assets/spec-template.zh_CN.md)。合并对本设计无帮助的模板分区；已有 Spec 不必为匹配新模板而重排。
+英文使用 [assets/spec-template.md](assets/spec-template.md)，中文使用 [assets/spec-template.zh_CN.md](assets/spec-template.zh_CN.md)。合并对本设计无帮助的模板分区；已有 Spec 不必为匹配新模板而重排。论文主线是 `type: paper` 的 Spec，模板由 `paper-storyline` 提供。
 
 ## 完成
 

@@ -20,6 +20,9 @@ CURRENT = {
     "synthesize",
     "release-code",
     "remote-run",
+    "paper-storyline",
+    "paper-review",
+    "literature-search",
 }
 RETIRED = {
     "converge-to-spec",
@@ -49,7 +52,7 @@ def frontmatter_name(text: str) -> str:
 
 
 class SkillCatalogTests(unittest.TestCase):
-    def test_catalog_contains_exactly_ten_default_skills(self) -> None:
+    def test_catalog_contains_exactly_the_default_skills(self) -> None:
         discovered = {
             path.parent.name for path in SKILLS.glob("*/SKILL.md") if path.is_file()
         }

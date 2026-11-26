@@ -39,7 +39,7 @@ Increment `revision` when scope, behavior, interfaces, constraints, or judgment 
 
 For a replacement, describe the intended predecessor in the draft without invalidating it. Write reciprocal `supersedes` and `superseded_by` links and mark the predecessor `superseded` only after the successor is implemented, accepted for use, and validated.
 
-Use [assets/spec-template.md](assets/spec-template.md) for English or [assets/spec-template.zh_CN.md](assets/spec-template.zh_CN.md) for Chinese. Merge template divisions that do not help this design; existing Specs need not be rearranged to match a newer template.
+Use [assets/spec-template.md](assets/spec-template.md) for English or [assets/spec-template.zh_CN.md](assets/spec-template.zh_CN.md) for Chinese. Merge template divisions that do not help this design; existing Specs need not be rearranged to match a newer template. A paper storyline is a Spec of type `paper`, and `paper-storyline` supplies its template.
 
 ## Finish
 

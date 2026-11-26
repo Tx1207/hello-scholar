@@ -44,6 +44,7 @@ Skill 应提供可复用的领域判断方法，以及让它可靠落地的必�
 | [Anthropic skill-creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) | 解释方法理由、从反馈概括规律、删掉无用提示；用于本维护说明及全体 Skill 的写作。[该 Skill 的许可](https://github.com/anthropics/skills/blob/main/skills/skill-creator/LICENSE.txt)为 Apache-2.0。 |
 | [Anthropic doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | 借鉴让缺少聊天上下文的读者检查歧义、遗漏与矛盾的方法，不复制其长提示词或固定确认流程。 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 比较成功与失败条件，沿数据流定位问题，以最小诊断检验解释；不移植固定阶段和强制 Skill 路由。仓库 [MIT](https://github.com/obra/superpowers/blob/main/LICENSE)。 |
+| [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) | `paper-review` 的思路评审六维加权表、稿件评审七维表、总分档位与置信度锚点改编自其 `ccf-idea-reviewer` 和 `ccf-paper-reviewer`；`paper-storyline` 借鉴“从问题出发、加模块不算进展”的思路推导，`literature-search` 借鉴来源分工、不凭摘要片段下结论、保护未发表想法和方向分类。不移植其前置 Skill、工作目录、交接规则、会议细则和独立专家流程。仓库 [MIT](https://github.com/mikubaka88/CCFA-Skills/blob/main/LICENSE)，Copyright (c) 2026 Chaoyue Li。 |
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 区分观察与候选解释，核对比较单位、适用条件与证据范围；未报告不能直接推成未执行。只借鉴科研判断方法，不移植其领域工具和完整评估体系。[仓库许可](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md)及所查具体 Skill 为 MIT，其他内容按各自许可判断。 |
 
 引用文章观点时注明来源；直接采用或实质改写可复用代码、提示词时保留相应版权与许可。许可证不能从仓库名称或相邻 Skill 推定。

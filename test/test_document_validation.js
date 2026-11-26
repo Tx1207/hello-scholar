@@ -135,6 +135,15 @@ test("accepts a Spec-only project without Plan or Tasks diagnostics", () => {
   assert.deepEqual(input, before, "validation must not mutate discovery results");
 });
 
+test("accepts a paper storyline Spec of type paper", () => {
+  const result = validateDocumentSet(discovery([
+    document(`${bundle}/spec.md`, specAttributes({ type: "paper" })),
+  ]));
+
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.specs[0].type, "paper");
+});
+
 test("reports historical Plan and Tasks as notices without parsing them as core documents", () => {
   const result = validateDocumentSet(discovery([
     document(`${bundle}/spec.md`, specAttributes()),

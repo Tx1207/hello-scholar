@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Search"
+  short_description: "Find and verify related work for a paper"
+  default_prompt: "Use $literature-search to find and verify the work closest to this paper's core claims and record it in related-work.md."

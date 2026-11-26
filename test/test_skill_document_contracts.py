@@ -168,6 +168,33 @@ class SkillDocumentContractTests(unittest.TestCase):
             self.assertIn("record-experiment", rules)
             self.assertNotIn("run.sh", rules)
 
+    def test_paper_skills_anchor_work_to_core_claims(self) -> None:
+        storyline = (ROOT / "skills/paper-storyline/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("Spec of type `paper`", storyline)
+        self.assertIn("outside the hello-scholar managed block", storyline)
+        self.assertIn("First confirm the experiment was done correctly", storyline)
+        self.assertIn("never relax a criterion to make a result pass", storyline)
+        for name in ("paper-rules.md", "paper-rules.zh_CN.md"):
+            rules = (ROOT / "skills/paper-storyline/assets" / name).read_text(encoding="utf-8")
+            self.assertIn("AC-NN", rules)
+            self.assertIn("paper-review", rules)
+        for name in ("paper-spec-template.md", "paper-spec-template.zh_CN.md"):
+            template = (ROOT / "skills/paper-storyline/assets" / name).read_text(encoding="utf-8")
+            self.assertIn("type: paper", template)
+        review = (ROOT / "skills/paper-review/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("not a gate on whether to proceed", review)
+        self.assertIn("Judge novelty only against verified work in `related-work.md`", review)
+        self.assertIn("rescore the previous version with the new rubric", review)
+        self.assertIn("Drift is judged by where effort goes", review)
+        self.assertIn("check that these claims match its core claims", review)
+        search = (ROOT / "skills/literature-search/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("a stable link that was actually opened", search)
+        self.assertIn("Never put draft sentences, unpublished results", search)
+        for name in ("AGENTS.md", "AGENTS-zh.md"):
+            self.assertNotIn("paper-storyline", (ROOT / name).read_text(encoding="utf-8"))
+        for path in (ROOT / "skills").glob("paper-*/**/*.md"):
+            self.assertNotIn("CCFA", path.read_text(encoding="utf-8"), str(path))
+
     def test_handoff_stores_only_nonrecoverable_context(self) -> None:
         skill = (ROOT / "skills/handoff/SKILL.md").read_text(encoding="utf-8")
         template = (ROOT / "skills/handoff/assets/handoff-template.md").read_text(

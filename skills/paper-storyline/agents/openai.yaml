@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Storyline"
+  short_description: "Set and adjust a paper's question, insight, and core claims"
+  default_prompt: "Use $paper-storyline to establish or revise this paper's storyline and its core claims, and write the project's rules that keep work tied to them."

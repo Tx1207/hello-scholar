@@ -16,7 +16,7 @@ const REQUIRED_FIELDS = {
 };
 
 const ENUMS = {
-  specType: new Set(["research", "prototype", "capability", "system-design"]),
+  specType: new Set(["research", "prototype", "capability", "system-design", "paper"]),
   specStatus: new Set(["draft", "accepted", "completed", "rejected", "withdrawn", "superseded"]),
   recordStatus: new Set(["planned", "running", "completed", "failed", "interrupted", "cancelled"]),
 };

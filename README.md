@@ -2,11 +2,11 @@
 
 **让开发方案、科研实验和协作上下文留在项目中。**
 
-hello-scholar 是面向科研与开发的 Agent 工作流，提供[通用工程规则](AGENTS-zh.md)、十个独立 Skills 和文档 CLI。你用自然语言描述目标，Codex、Claude Code 等 Agent 根据任务选择方法，把具体方案、实际执行和关键判断保存为可接续的项目文件。
+hello-scholar 是面向科研与开发的 Agent 工作流，提供[通用工程规则](AGENTS-zh.md)、十三个独立 Skills 和文档 CLI。你用自然语言描述目标，Codex、Claude Code 等 Agent 根据任务选择方法，把具体方案、实际执行和关键判断保存为可接续的项目文件。
 
 它适合需要持续迭代的开发项目、需要比较与复现的科研实验，以及经常切换会话或协作 Agent 的工作。日常小修改直接完成；需要长期保留的设计和证据按各自用途保存。
 
-[快速开始](#快速开始) · [开发工作流](#开发工作流) · [五种思考原则](#五种思考原则) · [跨 Agent 协作](#跨-agent-协作) · [科研工作流](#科研工作流) · [十个 Skills](#十个-skills) · [项目文件](#项目文件) · [安装与维护](#安装与维护)
+[快速开始](#快速开始) · [开发工作流](#开发工作流) · [五种思考原则](#五种思考原则) · [跨 Agent 协作](#跨-agent-协作) · [科研工作流](#科研工作流) · [十三个 Skills](#十三个-skills) · [项目文件](#项目文件) · [安装与维护](#安装与维护)
 
 ## 快速开始
 
@@ -33,7 +33,7 @@ hello-scholar install codex
 hello-scholar install claude
 ```
 
-Git 项目以仓库根目录为安装目标，其他目录使用当前目录。安装默认包含**全部 10 个 Skills**。
+Git 项目以仓库根目录为安装目标，其他目录使用当前目录。安装默认包含**全部 13 个 Skills**。
 
 | 客户端 | 项目规则 | Skill 目录 |
 | --- | --- | --- |
@@ -246,9 +246,9 @@ sequenceDiagram
 做完停在本地，告诉我复现情况和推送命令。
 ```
 
-## 十个 Skills
+## 十三个 Skills
 
-全部 10 个 Skills 随安装提供，可以独立使用。主 Agent 负责整体目标、通用设计、普通实现、科研设计、验证与事实同步；专项 Skill 提供对应工作的判断方法。
+全部 13 个 Skills 随安装提供，可以独立使用。主 Agent 负责整体目标、通用设计、普通实现、科研设计、验证与事实同步；专项 Skill 提供对应工作的判断方法。
 
 | Skill | 何时使用 | 交付什么 |
 | --- | --- | --- |
@@ -258,6 +258,9 @@ sequenceDiagram
 | [review](skills/review/SKILL.zh_CN.md) | 需要独立检查方案、代码或研究证据 | 有实质影响的发现、依据、触发条件和处理方向。 |
 | [ponytail](skills/ponytail/SKILL.zh_CN.md) | 指定改动或模块出现非必要复杂性 | 实际简化、保留行为的依据及相关验证。 |
 | [synthesize](skills/synthesize/SKILL.zh_CN.md) | 整理思路、实验结果、研究笔记或周报 | 有证据支撑的认识、影响和有条件的可复用经验。 |
+| [paper-storyline](skills/paper-storyline/SKILL.zh_CN.md) | 论文方向未定需要构思、确定或调整论文走向，或工作偏离论文需要重新对齐 | 研究问题、难点、核心洞见和 2–4 条核心主张组成的论文主线 Spec，以及写进项目、让新工作对照核心主张的规则。 |
+| [paper-review](skills/paper-review/SKILL.zh_CN.md) | 判断 idea 值不值得做、给稿件打分、比较版本，或每批实验后检查是否偏离 | 按固定评分表给出的分数、依据和加分条件，偏离检查结论，以及追加到 `review.md` 的评审记录。 |
+| [literature-search](skills/literature-search/SKILL.zh_CN.md) | 摸清方向现状、核实最接近的工作，或查找相关论文、数据集和基线 | 逐篇核实、标明与核心主张关系的 `related-work.md`，以及检索覆盖的边界。 |
 | [remote-run](skills/remote-run/SKILL.zh_CN.md) | 一个 Agent 在本地改代码，另一个 Agent 在通过 SSH 访问的 GPU 服务器上修改和运行代码 | 只做快进的双向 Git 同步脚本，写入本地和服务器两边的规则，以及真实服务器上的验收结果。 |
 | [release-code](skills/release-code/SKILL.zh_CN.md) | 把研究代码整理成可复现的开源版本，或在研究代码变化后更新它 | 在独立分支上组装好的公开版本、泄漏检查结果，以及逐条对照论文报告结果的复现结论；推送需另行授权。 |
 | [docs-maintenance](skills/docs-maintenance/SKILL.zh_CN.md) | 检查文档、同步导航或维护已采用架构 | 一致的项目说明、检查结果或生成索引。 |
@@ -406,5 +409,6 @@ npm test
 - [Matt Pocock Skills](https://github.com/mattpocock/skills)、[Superpowers](https://github.com/obra/superpowers)、[Anthropic Skills](https://github.com/anthropics/skills)。
 - [Ponytail](https://github.com/DietrichGebert/ponytail)、[Waza](https://github.com/tw93/Waza)、[K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)。
 - [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)、[hai-stack](https://github.com/hylarucoder/hai-stack)、[andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)。
+- [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)：`paper-review` 的两张评分表，以及 `paper-storyline`、`literature-search` 的部分方法。
 
 来源与许可说明见 [Skill 维护参考](docs/maintenance/skill-authoring.md#参考方法与采用范围)。
