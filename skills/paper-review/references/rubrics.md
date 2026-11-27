@@ -9,7 +9,7 @@ Version: v1. Each review entry records the version it used; increment the versio
 | Problem importance and specificity | 20 | Is there a concrete unmet need, unexplained phenomenon, or capability gap with real consequences? |
 | Novelty against the closest work | 25 | Against the verified closest work, what remains new? |
 | Insight | 20 | Is there a non-obvious explanation, formulation, or connection? |
-| Mechanism coherence | 20 | Can the assumptions and mechanism logically resolve the problem? |
+| Mechanism coherence | 20 | Can the assumptions and mechanism logically resolve the problem, and are departures from the framework they build on stated, with a derivation or a planned test? |
 | Necessity of each component | 10 | Does every component serve the central idea? |
 | Fit with the target community | 5 | If realized, would the target community value this contribution? |
 

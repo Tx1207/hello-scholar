@@ -203,6 +203,12 @@ class SkillDocumentContractTests(unittest.TestCase):
         self.assertIn("judged again under significance", review)
         self.assertIn("official review form for that year", review)
         self.assertIn("beyond measuring the phenomenon", storyline)
+        self.assertIn("stating where each quantity comes from", storyline)
+        self.assertIn("A departure is not a defect by itself", storyline)
+        design_review = (ROOT / "skills/review/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("A departure is a finding only when", design_review)
+        rubrics = (ROOT / "skills/paper-review/references/rubrics.md").read_text(encoding="utf-8")
+        self.assertIn("are departures from the framework they build on stated", rubrics)
         self.assertIn("level 3 of the coverage levels in `literature-search`", storyline)
         for name in ("paper-rules.md", "paper-rules.zh_CN.md"):
             rules = (ROOT / "skills/paper-storyline/assets" / name).read_text(encoding="utf-8")
