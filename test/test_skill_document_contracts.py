@@ -100,6 +100,8 @@ class SkillDocumentContractTests(unittest.TestCase):
         self.assertIn("not by labels such as \"Option B\"", agents)
         self.assertIn("use every free GPU it can use", agents)
         self.assertIn("Never close sessions or processes you did not start", agents)
+        self.assertIn("Before implementing a design written by another agent or model", agents)
+        self.assertIn("Make the final message self-contained", agents)
         self.assertIn("before → after", specs)
 
     def test_grilling_deepens_requests_without_enlarging_them(self) -> None:

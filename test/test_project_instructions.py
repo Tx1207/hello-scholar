@@ -33,8 +33,6 @@ class ProjectInstructionsTests(unittest.TestCase):
             encoding="utf-8"
         )
         for text in (english, chinese):
-            self.assertIn("hello-scholar docs check", text)
-            self.assertIn("hello-scholar docs sync", text)
             self.assertNotIn("plan.md", text)
             self.assertNotIn("tasks.md", text)
             self.assertIn(
@@ -47,6 +45,9 @@ class ProjectInstructionsTests(unittest.TestCase):
             self.assertIn("✅完成", text)
             self.assertNotIn("npm test", text)
             self.assertIn("CONTRIBUTING.md", text)
+        docs = (ROOT / "skills/docs-maintenance/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("hello-scholar docs check", docs)
+        self.assertIn("hello-scholar docs sync", docs)
         self.assertNotIn("Current project language: Chinese", english)
         self.assertNotIn("当前项目语言：中文", chinese)
 
